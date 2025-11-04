@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: grid;
+    text-align: center;
+    justify-content: center;
+    margin: 30px;
+}
+
+p {
+    justify-self: start;
+    margin-bottom: 0px;
+}
+
+.time {
+    display: inline-flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px;
+    font-size: 30px;
+}
+
+.number {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    max-height: 100%;
+    max-width: 100%;
+    height: 1em;
+    width: 2em;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.buttons button {
+    font-size: 18px;
+}
+
+#alert {
+    color: red;
+    font-weight: bold;
+    padding: 16px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Timer</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Timer</h1>
+        <p>When you enter a number in the box and press Start, the countdown will begin.</p>
+        <p>When the countdown is running, press Pause to pause it.</p>
+        <p>Pressing the Reset button will return the display to its state before the countdown began.</p>
+        <p>You can press Stop to end the countdown.</p>
+        <p>Decimals are not allowed.</p>
+        <div class="time">
+            <div class="hour">
+                <input id="hour" type="number" class="number" max="99" min="0">
+                <span class="degree">hr</span>
+            </div>
+            <div class="minute">
+                <input id="minute" type="number" class="number" max="59" min="0">
+                <span class="degree">min</span>
+            </div>
+            <div class="second">
+                <input id="second" type="number" class="number" max="59" min="0">
+                <span class="degree">sec</span>
+            </div>
+        </div>
+        <div class="buttons">
+            <button id="start">Start</button>
+            <button id="reset">Reset</button>
+            <button id="stop">Stop</button>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
